@@ -1,0 +1,12 @@
+ <%@include file="a1.jsp" %>
+<div style="margin-top: 220px;">
+<h1 >Change Password</h1>
+
+<form method="post" action="ChangePassword1.jsp" >
+    <p>Old Password <input type="password" name="T1" /></p>
+    <p>New Password <input type="password" name="T2" /></p>
+    <p>Confirm Password <input type="password" name="T3" /></p>
+    <p><input type="submit" value="Change" name="B1" /></p>
+</form>
+</div>
+<%@include file="a2.jsp" %>
